@@ -1,5 +1,8 @@
-// gst.js
-window.GST_DETAILS = {
-  gstin: "24KGNPS7490P1Z1", // Apna 15-digit GST number yahan daalein
-  state: "Gujarat"
-};
+const GST_NUMBER = "24KGNPS7490P1Z1";
+
+window.addEventListener("DOMContentLoaded", function () {
+  const gstBox = document.getElementById("gst-number");
+  if (gstBox && GST_NUMBER) {
+    gstBox.textContent = "GSTIN: " + GST_NUMBER;
+  }
+});
