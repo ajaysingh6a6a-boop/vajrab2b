@@ -1,4 +1,4 @@
-const GST_NUMBER = "24KGNPS7490P1Z1";
+const GST_NUMBER = "";
 
 window.addEventListener("DOMContentLoaded", function () {
   const gstBox = document.getElementById("gst-number");
